@@ -27,13 +27,13 @@
     "vue-router": "^4.6.0"
   },
   "devDependencies": {
-    "eslint": "^8.57.0",
+    "eslint": "^10.16.0",
     "eslint-plugin-vue": "^9.0.0",
     "vite-plugin-checker": "^0.7.1",
     "eslint-config-prettier": "^8.1.0",
     "prettier": "^2.5.1",
     "@intlify/vite-plugin-vue-i18n": "^3.3.1",
-    "@quasar/app-vite": "^1.9.0",
+    "@quasar/app-vite": "^3.10.4",
     "autoprefixer": "^10.4.2",
     "postcss": "^8.4.14"
   },
